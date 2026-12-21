@@ -1,4 +1,4 @@
-"""AI Guardrails & LLM Safety Directory — CLI.
+"""AI Guardrails & LLM Safety Directory - CLI.
 
 Search, filter, and export a curated registry of LLM guardrails/safety tools,
 and regenerate the README from it.

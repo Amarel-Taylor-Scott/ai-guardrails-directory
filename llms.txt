@@ -1,0 +1,21 @@
+# AI Guardrails & LLM Safety Directory
+
+> Curated, machine-readable registry and pure-stdlib Python CLI (`guard-dir`) cataloging validation and guardrail frameworks, prompt-injection detectors, claim-consistency and continuous 0-100 policy contradiction verifiers, PII redaction engines, red-teaming scanners, open-weight safety classifiers, and moderation APIs.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Categorized LLM guardrails and safety directory, source legend, and CLI quick-start commands.
+- [SKILL.md](SKILL.md): Agent skill workflow and guardrails for querying, exporting, and maintaining the safety catalog.
+- [data.py](data.py): Typed `Tool` and `Category` registry (`TOOLS`).
+- [main.py](main.py): Zero-dependency CLI (`list`, `search`, `categories`, `stats`, `export`, `generate`, `version`).
+- [report.py](report.py): Deterministic `README.md` generator synchronized with `data.py`.
+- [CONTRIBUTING.md](CONTRIBUTING.md): License verification and submission checklist for new guardrail entries.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [injectguard](https://github.com/Amarel-Taylor-Scott/injectguard): MIT pure-stdlib prompt-injection and untrusted tool-output heuristic detector.
+- [claim-consistency-auditor](https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor): MIT pure-stdlib quote-span and cross-document numeric/temporal claim-consistency and OTLP calibration drift auditor.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.

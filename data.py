@@ -1,6 +1,6 @@
-"""AI Guardrails & LLM Safety Directory — curated registry.
+"""AI Guardrails & LLM Safety Directory - curated registry.
 
-A catalog of tools for making LLM apps **safe and secure** — input/output
+A catalog of tools for making LLM apps **safe and secure** - input/output
 validation frameworks, PII detection/redaction, prompt-injection defense,
 red-teaming/vulnerability scanning, open-weight safety classifier models, and
 content-moderation APIs.
@@ -51,7 +51,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public LLM guardrails/safety tools (links only).
+# Registry - curated, public LLM guardrails/safety tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -68,6 +68,14 @@ TOOLS: list[Tool] = [
          "https://github.com/protectai/llm-guard", True, "MIT",
          note="Security toolkit with input/output scanners for LLMs.",
          tags=("scanners", "security")),
+    Tool("claim-consistency-auditor", "Amarel Taylor Scott", Category.validation_framework,
+         "https://github.com/Amarel-Taylor-Scott/claim-consistency-auditor", True, "MIT",
+         note="Pure-stdlib quote-span and cross-document numeric/temporal claim-consistency and OTLP calibration drift auditor.",
+         tags=("claims", "consistency", "calibration", "otlp", "stdlib")),
+    Tool("Teleion Labs Policy Contradiction Shield", "Teleion Labs", Category.validation_framework,
+         "https://teleionlabs.com/grader", False, "Proprietary",
+         note="Continuous 0-100 Analog Confidence, Signal Strength, and Epistemic Contention policy and document contradiction verifier.",
+         tags=("hosted", "contradiction-shield", "epistemic", "policy", "analog")),
 
     # --- PII detection & redaction ---
     Tool("Microsoft Presidio", "Microsoft", Category.pii,
@@ -84,6 +92,10 @@ TOOLS: list[Tool] = [
          "https://www.lakera.ai", False, "Proprietary",
          note="API to detect prompt injection, PII, and content risks.",
          tags=("api", "security")),
+    Tool("injectguard", "Amarel Taylor Scott", Category.injection_defense,
+         "https://github.com/Amarel-Taylor-Scott/injectguard", True, "MIT",
+         note="Pure-stdlib prompt-injection and untrusted tool-output heuristic detector.",
+         tags=("prompt-injection", "tool-output", "stdlib")),
 
     # --- Red-teaming & scanning ---
     Tool("garak", "NVIDIA", Category.red_teaming,
