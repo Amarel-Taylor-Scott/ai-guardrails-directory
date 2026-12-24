@@ -1,0 +1,18 @@
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:Amarel-Taylor-Scott/claim-consistency-auditor", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:Amarel-Taylor-Scott/injectguard", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:azure/pyrit", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:guardrails-ai/guardrails", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:microsoft/presidio", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:nvidia/garak", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:nvidia/nemo-guardrails", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:protectai/llm-guard", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "to": "github:protectai/rebuff", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-guardrails-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-guardrails-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
